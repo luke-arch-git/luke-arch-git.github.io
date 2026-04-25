@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Vencent W. 的个人网站，记录 AI、科技与环境工程之间的长期观察、实验和项目。"
+    />
+    <title>Vencent W. | AI, Tech & Environmental Engineering</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark">VW</span>
+        <span class="brand-text">Field Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#focus">关注</a>
+        <a href="#work">项目</a>
+        <a href="#notes">笔记</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <canvas id="field-canvas" class="field-canvas" aria-hidden="true"></canvas>
+        <div class="grid-wash" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+          <p class="eyebrow">AI systems · technology culture · environmental engineering</p>
+          <h1 id="hero-title">Vencent W.</h1>
+          <p class="hero-copy">
+            我在 AI、科技与环境工程之间做长期观察：把复杂系统拆开，把现实问题放回现场，
+            也把那些值得认真对待的新工具记录下来。
+          </p>
+          <div class="hero-actions" aria-label="主要操作">
+            <a class="button button-primary" href="#work">查看项目</a>
+            <a class="button button-secondary" href="#notes">阅读笔记</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="当前状态">
+          <div>
+            <span class="metric-label">Current Mode</span>
+            <strong>Building useful bridges</strong>
+          </div>
+          <div>
+            <span class="metric-label">Reading Stack</span>
+            <strong>Agents, water systems, climate data</strong>
+          </div>
+          <div>
+            <span class="metric-label">Signal</span>
+            <strong>Practical curiosity</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section id="focus" class="section section-light" aria-labelledby="focus-title">
+        <div class="section-heading">
+          <p class="section-kicker">Focus Areas</p>
+          <h2 id="focus-title">三个长期交叉点</h2>
+        </div>
+        <div class="focus-grid">
+          <article class="focus-card">
+            <span class="card-index">01</span>
+            <h3>AI 作为工程工具</h3>
+            <p>
+              关注智能体、知识工作流和模型能力边界。不是只看炫技，而是看它如何改变问题拆解、
+              决策辅助和个人生产力。
+            </p>
+          </article>
+          <article class="focus-card">
+            <span class="card-index">02</span>
+            <h3>技术如何进入现实</h3>
+            <p>
+              观察软件、硬件、数据平台和社会系统之间的摩擦：哪些技术能落地，哪些会被组织、
+              成本和习惯慢慢磨平。
+            </p>
+          </article>
+          <article class="focus-card">
+            <span class="card-index">03</span>
+            <h3>环境工程的系统视角</h3>
+            <p>
+              从水、废弃物、排放、能耗与城市基础设施出发，理解环境问题的约束条件，
+              寻找更可执行的改进路径。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="work" class="section section-dark" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="section-kicker">Selected Work</p>
+          <h2 id="work-title">可以慢慢长大的项目架子</h2>
+        </div>
+
+        <div class="work-list">
+          <article class="work-item">
+            <div class="work-meta">
+              <span>Prototype</span>
+              <span>AI Workflow</span>
+            </div>
+            <div class="work-copy">
+              <h3>个人 AI 工作流实验室</h3>
+              <p>
+                记录提示词、工具链、自动化流程和真实使用后的取舍。目标是把“看起来很聪明”
+                变成“每天真的省时间”。
+              </p>
+            </div>
+            <a href="#contact" aria-label="了解个人 AI 工作流实验室">保持更新</a>
+          </article>
+
+          <article class="work-item">
+            <div class="work-meta">
+              <span>Research</span>
+              <span>Environment</span>
+            </div>
+            <div class="work-copy">
+              <h3>环境数据观察笔记</h3>
+              <p>
+                用公开数据、简单模型和工程常识追踪城市环境议题：水质、碳排、能源效率、
+                材料循环，以及它们背后的基础设施。
+              </p>
+            </div>
+            <a href="#notes" aria-label="阅读环境数据观察笔记">阅读方向</a>
+          </article>
+
+          <article class="work-item">
+            <div class="work-meta">
+              <span>Essay</span>
+              <span>Technology</span>
+            </div>
+            <div class="work-copy">
+              <h3>技术采用的现实主义</h3>
+              <p>
+                写给对新技术兴奋、但也愿意看清复杂性的人。讨论产品、组织、学习曲线和
+                “为什么好工具并不总会赢”。
+              </p>
+            </div>
+            <a href="#notes" aria-label="阅读技术采用相关文章">查看文章</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="notes" class="section section-light notes-section" aria-labelledby="notes-title">
+        <div class="section-heading">
+          <p class="section-kicker">Notes</p>
+          <h2 id="notes-title">最近想写的题目</h2>
+        </div>
+
+        <div class="notes-layout">
+          <article class="featured-note">
+            <p class="note-date">2026 · Draft</p>
+            <h3>当 AI 进入环境工程现场，最先改变的可能不是模型，而是记录方式</h3>
+            <p>
+              现场数据、经验判断、巡检照片、历史报表和法规要求，原本分散在不同格式里。
+              如果 AI 能先把这些材料变得可查询、可追踪、可复盘，价值会比一次性的自动结论更稳。
+            </p>
+          </article>
+
+          <div class="note-stack" aria-label="文章列表">
+            <a href="#contact">
+              <span>01</span>
+              <strong>我如何评估一个新的 AI 工具是否值得长期使用</strong>
+            </a>
+            <a href="#contact">
+              <span>02</span>
+              <strong>环境工程里的数据并不总是“大数据”</strong>
+            </a>
+            <a href="#contact">
+              <span>03</span>
+              <strong>技术乐观主义需要一点工程约束</strong>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section method-section" aria-labelledby="method-title">
+        <div class="section-heading">
+          <p class="section-kicker">Method</p>
+          <h2 id="method-title">我的工作方式</h2>
+        </div>
+
+        <div class="method-strip">
+          <div class="method-step">
+            <span>Observe</span>
+            <p>先看真实场景里的约束、成本和人的行为。</p>
+          </div>
+          <div class="method-step">
+            <span>Model</span>
+            <p>再用模型、流程图或数据表把问题结构化。</p>
+          </div>
+          <div class="method-step">
+            <span>Prototype</span>
+            <p>做小而能运行的实验，尽快暴露假设。</p>
+          </div>
+          <div class="method-step">
+            <span>Write</span>
+            <p>把结论写清楚，让下一次判断站在更高处。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section" aria-labelledby="contact-title">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title">如果你也在这些交叉点上思考，欢迎联系。</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" href="https://github.com/luke-arch-git" target="_blank" rel="noreferrer">GitHub Profile</a>
+          <a class="button button-secondary" href="#notes">Read Notes</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
